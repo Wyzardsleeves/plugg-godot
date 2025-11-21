@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://d16vcjb54dpnm"]
+
+[ext_resource type="Texture2D" uid="uid://0gxmv3lbnoss" path="res://icon.svg" id="1_u5hjr"]
+[ext_resource type="Script" uid="uid://dcv8sm4n8kklr" path="res://addons/plugg/texture_button.gd" id="2_85yer"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 130.0
+offset_bottom = 129.0
+texture_normal = ExtResource("1_u5hjr")
+script = ExtResource("2_85yer")
